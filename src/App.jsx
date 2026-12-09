@@ -9,6 +9,9 @@ import melogvanoPhoto from './assets/artists/melogvano.png'
 import piccoloStronzoPhoto from './assets/artists/piccolo stronzo.png'
 import emmeDPhoto from './assets/artists/emmed.png'
 import masCalzonePhoto from './assets/artists/màs calzone.png'
+import giannaPhoto from './assets/artists/gianna.png'
+import dinaLampaPhoto from './assets/artists/dina lampa.png'
+import bolloFrancoPhoto from './assets/artists/bollo franco.png'
 import { artistChallenges, lyricsByTitle, lyricChallenges, normalizeSongTitle } from './content/lyrics'
 import './App.css'
 
@@ -45,7 +48,10 @@ const lyricSpeakerNames = new Set([
   'Lucian',
   'MelogVano',
   'EmmeD',
-  'Màs Calzone'
+  'Màs Calzone',
+  'Gianna',
+  'Dina Lampa',
+  'Bollo Franco'
 ])
 
 function getHookLineIndexes(lines) {
@@ -111,6 +117,36 @@ const crew = [
     style: 'Dense wordplay, absurdist imagery, vulgar humour, cultural references, linguistic games.',
     influences: 'Italian underground rap, surrealist comedy, internet humour, Italian regional culture, literary/cultural references, and the tradition of deliberately excessive punchline writing.',
     featured: true,
+  },
+  {
+    name: 'Bollo Franco',
+    image: bolloFrancoPhoto,
+    monochrome: true,
+    role: 'Collaborating artist',
+    tagline: '???',
+    description: '???',
+    style: '???',
+    influences: '???',
+  },
+  {
+    name: 'Dina Lampa',
+    image: dinaLampaPhoto,
+    monochrome: true,
+    role: 'Collaborating artist',
+    tagline: '???',
+    description: '???',
+    style: '???',
+    influences: '???',
+  },
+  {
+    name: 'Gianna',
+    image: giannaPhoto,
+    monochrome: true,
+    role: 'Collaborating artist',
+    tagline: '???',
+    description: '???',
+    style: '???',
+    influences: '???',
   },
   {
     name: 'EmmeD',
